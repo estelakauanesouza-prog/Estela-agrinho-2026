@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Página Web</title>
+    <style>
+        /* Um estilo rápido para não ficar aquela tela branca sem graça */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #007acc;
+        }
+        button {
+            background-color: #007acc;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #005999;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Olá, Mundo! 🚀</h1>
+        <p>Este é o seu primeiro código HTML rodando direto no navegador.</p>
+        <br>
+        <button onclick="interagir()">Clique em mim</button>
+    </div>
+
+    <script>
+        // Uma função simples para dar vida ao botão
+        function interagir() {
+            alert("Boa! O código HTML, CSS e JavaScript estão funcionando juntos!");
+        }
+    </script>
+
+</body>
+</html>
